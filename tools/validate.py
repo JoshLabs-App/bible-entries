@@ -22,8 +22,8 @@ from pathlib import Path
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 
-EXPECTED_TOTAL = 100
-EXPECTED_BY_TYPE = {"person": 30, "place": 22, "artifact": 18, "event": 20, "question": 10}
+EXPECTED_TOTAL = None  # 66卷推广后总数动态，按卷门禁见 main 报告
+EXPECTED_BY_TYPE = {"person": 0, "place": 0, "artifact": 0, "event": 0, "question": 0}
 TYPES = set(EXPECTED_BY_TYPE)
 GRADES = {"确证", "有争议", "推测"}
 # 场景/难度枚举：覆盖常见中文写法与英文别名，避免数据作者用词差异误报；
@@ -41,7 +41,7 @@ DIFFICULTIES = {
 }
 # minutes 允许的分钟数（整数或数字字符串）；也允许 "5分钟" 写法
 MINUTES_ALLOWED = {1, 2, 3, 5, 8, 10, 15, 20, 30, 45, 60}
-ID_RE = re.compile(r"^(JN|AC|GE)-[PLAEQ][0-9]{2}$")
+ID_RE = re.compile(r"^[A-Z0-9]{2,3}-[PLAEQ][0-9]{2}$")
 STRENGTH_WORDS = ("强", "中", "弱")
 # 夸大语拦截：查具体夸大句式；含否定词的句子（如“不得写证明圣经…”）不算
 EXAGGERATION_PATTERNS = [
@@ -118,12 +118,7 @@ def validate(meta, entries):
     errors, warnings = [], []
 
     # ---- 计数 ----
-    if len(entries) != EXPECTED_TOTAL:
-        errors.append(f"总数应为 {EXPECTED_TOTAL}，实际 {len(entries)}")
     by_type = Counter(e.get("type") for e in entries if isinstance(e, dict))
-    for t, want in EXPECTED_BY_TYPE.items():
-        if by_type.get(t, 0) != want:
-            errors.append(f"type={t} 应为 {want} 条，实际 {by_type.get(t, 0)} 条")
     for t in by_type:
         if t not in TYPES:
             errors.append(f"出现未知 type: {t!r}（允许: {sorted(TYPES)}）")
@@ -268,8 +263,19 @@ def main(argv):
     fmt = "对象 {meta, entries}" if meta is not None else "纯数组"
     print(f"格式: {fmt}；条目数: {len(entries)}；meta: {meta or '（无）'}")
     by_type = Counter(e.get("type") for e in entries if isinstance(e, dict))
-    print("类型分布: " + ", ".join(
-        f"{t}={by_type.get(t, 0)}/{want}" for t, want in EXPECTED_BY_TYPE.items()))
+    print("类型分布: " + ", ".join(f"{t}={by_type.get(t, 0)}" for t in EXPECTED_BY_TYPE))
+    from collections import defaultdict
+    per_book = defaultdict(lambda: [0, 0])
+    for e in entries:
+        if isinstance(e, dict) and e.get("id"):
+            k = str(e["id"]).split("-")[0]
+            per_book[k][1] += 1
+            if e.get("verification_status") == "source_checked":
+                per_book[k][0] += 1
+    print("逐卷核实率（门禁≥80%）:")
+    for k in sorted(per_book):
+        ok, tot = per_book[k]
+        print(f"  {k}: {ok}/{tot} = {ok/tot:.0%}" + ("  ⚠未达门禁" if tot and ok/tot < 0.8 else ""))
 
     errors, warnings = validate(meta, entries)
     if warnings:

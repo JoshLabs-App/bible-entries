@@ -50,6 +50,15 @@ ASKBIBLE_FEEDBACK_URL = "https://askbible.me/feedback"
 _T2S_KEYS = "該牆孫羅腸兩進現誦東擔綁顧銳計寬賊賞鍊麼輕幾違奪驚鴿衝懲賤時禱數擁覺慾脫聞別後脈恆順緣堅晝獸嬰盜繫臺從姦獨揚僕轟緊與橫憑喚纏論曉搶戰號歸寶縫誰報惡樂爭禮蟲虧櫃彿謀廟網騎許殘餧準總懸顯囑賽潔響貪盤樹兌嚴還設旣斷臨氣請鋪彌層誠編農雙統靈辯餅屍擋纜陽嗎捨褻遞軛極規攆懇僅觀裝頓膽責廳嚇訝間險陰莊屬齒託辦轉節擱訪質發難櫓蓮丟繩膠關種擠濟鬧辭張竊們夢豈興歎帶愛罷聽藝類華讚頭亂舉對頸罵飽賢惱鑒隱島壇厭選釋籲備驢灘懷廣颳飛擺連龕問煩養詩賣彎專倫終當敵稟墳談書帳壓變這將處藥識毀奮攔喪雲術遷謝釘罰樣舊窮隻鄰長讓錯淺務細業飄猶強籃貼過剛攏遠髏須負紛畢勵見陣麥穀應喫絨營瀆確風腫艱攪婦習夾淪單話費國戲籠癱證職雖狀駐謗貨紅衆點擾饑繼蹟視夥創虛貴塵學認盡義討臘髮製灣權錢勞錫澆萬漸獻勢驗騷掛滅鬆試門擬鐵階敗諉勝機於豐淚內榮乾謹壯烏悶亞穌屢嘗雞詛踐寫拋圍鱗魚煉贖騰導闖犢誚實頌繞荊會親歲殯銷譏鄉擊頂撫縱講財詭靜傳穢領議裏湧噠訴籤馬塗揀來卽聲棄淨絕換執個爲暫諱陳餘潑蘭謬熱經庫燈復劍據閉達產燒捲樓圖傷飾勸體槍駁欖鎖離詐謙礙瘋醫燭駒鳥歷薩隊煙載殺兒側曠呂縋壞無睜誇銀賜積剝塊餓納飲語瑪牀黨錨開悅聳給歡動遊謊滿搖鬮讀趕瘓願賴聖掃臥憫羣尋說車詳撲癲臉項訓賙諸隨誘織約幫館廢眞崙護遲損並齊結買懼異監邊卻師磯價條霧憂沒審牽飯瞞纔稱畫記犧園糧"
 _T2S_VALS = "该墙孙罗肠两进现诵东担绑顾锐计宽贼赏炼么轻几违夺惊鸽冲惩贱时祷数拥觉欲脱闻别后脉恒顺缘坚昼兽婴盗系台从奸独扬仆轰紧与横凭唤缠论晓抢战号归宝缝谁报恶乐争礼虫亏柜佛谋庙网骑许残𫗪准总悬显嘱赛洁响贪盘树兑严还设既断临气请铺弥层诚编农双统灵辩饼尸挡缆阳吗舍亵递轭极规撵恳仅观装顿胆责厅吓讶间险阴庄属齿托办转节搁访质发难橹莲丢绳胶关种挤济闹辞张窃们梦岂兴叹带爱罢听艺类华赞头乱举对颈骂饱贤恼鉴隐岛坛厌选释吁备驴滩怀广刮飞摆连龛问烦养诗卖弯专伦终当敌禀坟谈书帐压变这将处药识毁奋拦丧云术迁谢钉罚样旧穷只邻长让错浅务细业飘犹强篮贴过刚拢远髅须负纷毕励见阵麦谷应吃绒营渎确风肿艰搅妇习夹沦单话费国戏笼瘫证职虽状驻谤货红众点扰饥继迹视伙创虚贵尘学认尽义讨腊发制湾权钱劳锡浇万渐献势验骚挂灭松试门拟铁阶败诿胜机于丰泪内荣干谨壮乌闷亚稣屡尝鸡诅践写抛围鳞鱼炼赎腾导闯犊诮实颂绕荆会亲岁殡销讥乡击顶抚纵讲财诡静传秽领议里涌哒诉签马涂拣来即声弃净绝换执个为暂讳陈余泼兰谬热经库灯复剑据闭达产烧卷楼图伤饰劝体枪驳榄锁离诈谦碍疯医烛驹鸟历萨队烟载杀儿侧旷吕缒坏无睁夸银赐积剥块饿纳饮语玛床党锚开悦耸给欢动游谎满摇阄读赶痪愿赖圣扫卧悯群寻说车详扑癫脸项训赒诸随诱织约帮馆废真仑护迟损并齐结买惧异监边却师矶价条雾忧没审牵饭瞒才称画记牺园粮"
 T2S_MAP = dict(zip(_T2S_KEYS, _T2S_VALS))
+try:
+    import json as _json
+    _extra = _json.loads((Path(__file__).resolve().parent / "t2s_map.json").read_text(encoding="utf-8"))
+    if isinstance(_extra, dict):
+        for _k, _v in _extra.items():
+            if isinstance(_k, str) and isinstance(_v, str) and len(_k) == 1 and len(_v) == 1:
+                T2S_MAP.setdefault(_k, _v)
+except Exception:
+    pass
 T2S_PHRASES = {"藉着": "借着", "回覆": "回复", "彷彿": "仿佛"}
 
 
@@ -92,6 +101,17 @@ def load_entries(path):
 
 def load_scripture():
     books, metas = {}, {}
+    sdir = PROJECT_ROOT / "data" / "scripture"
+    files = sorted(sdir.glob("*.json")) if sdir.exists() else []
+    if files:
+        for p in files:
+            raw = json.loads(p.read_text(encoding="utf-8"))
+            meta = raw.get("meta") or {}
+            book = meta.get("book")
+            if book:
+                books[book] = raw.get("chapters") or {}
+                metas[book] = meta
+        return metas, books
     for book, fname in (("John", "scripture-john.json"), ("Acts", "scripture-acts.json")):
         p = PROJECT_ROOT / "data" / fname
         if p.exists():
@@ -454,14 +474,14 @@ def build_selfcheck_page(entries, version, today, sermons=None, sermon_meta=None
 <h1>读经自查</h1>
 <p class="meta">数据版本 {esc(version)} · 生成日期 {esc(today)} · 纯静态页面，答案不离开你的浏览器。</p>
 {SELFCHECK_HTML}
-<footer>圣经条目库（约翰福音+使徒行传） · 讲道是讲员的解释（解释层），非证据来源。</footer>
+<footer>圣经条目库（全66卷） · 讲道是讲员的解释（解释层），非证据来源。</footer>
 <script type="application/json" id="data">{data_json}</script>
 <script>const OFFLINE=false;
 const PAYLOAD=JSON.parse(document.getElementById('data').textContent);const DATA=PAYLOAD.entries||PAYLOAD;
 function esc(s){{return String(s??'').replace(/[&<>"']/g,c=>({{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}}[c]))}}
 {SELFCHECK_JS}</script>
 """
-    return page_shell("读经自查 — 圣经条目库（约翰福音+使徒行传）", body,
+    return page_shell("读经自查 — 圣经条目库（全66卷）", body,
                       description="答4道题生成读经路线：推荐条目与配套讲道（含时长）。",
                       canonical=f"{SITE_BASE}/selfcheck.html")
 
@@ -518,7 +538,7 @@ function copyErrata(){{if(!errataValid())return;const t=errataText();
     document.getElementById('er-msg').textContent='已复制，可粘贴到邮件或反馈页发送。';}}}}
 </script>
 """
-    return page_shell("勘误提交 — 圣经条目库（约翰福音+使徒行传）", body,
+    return page_shell("勘误提交 — 圣经条目库（全66卷）", body,
                       description="提交条目勘误：预填条目编号，经邮件发送，本站不存储。",
                       canonical=f"{SITE_BASE}/errata.html")
 
@@ -532,11 +552,11 @@ def build_search_page(entries, meta, version, today, offline=False, scripture=No
     if offline:
         head_note = (f"<!-- 离线版 · 数据版本 {version} · 生成日期 {today} · "
                      f"本文件完全自包含（数据内嵌、无外部资源）；"
-                     f"含约翰福音21章+使徒行传28章全文（1919官话和合译本原版，公有领域）；讲道只含元数据与链接，不含音频/全文 -->\n")
+                     f"含1919官话和合译本原版全文（公有领域）；讲道只含元数据与链接，不含音频/全文 -->\n")
     body = f"""
-<h1>圣经条目库（约翰福音+使徒行传）</h1>
+<h1>圣经条目库（全66卷）</h1>
 <p class="meta">共 {len(entries)} 条 · 数据版本 {esc(version)} · 生成日期 {esc(today)}
-{'· 离线版（自包含，无外部资源；含约翰福音21章+使徒行传28章全文（1919官话和合译本原版，公有领域）；讲道只含元数据与链接，不含音频/全文）' if offline else ''}</p>
+{'· 离线版（自包含，无外部资源；含1919官话和合译本原版全文（公有领域）；讲道只含元数据与链接，不含音频/全文）' if offline else ''}</p>
 <input type="search" id="q" placeholder="搜索关键词：人物 / 地点 / 文物 / 事件 / 经文出处…" aria-label="关键词搜索">
 <div class="filters">
 <label>类型 <select id="f-type"><option value="">全部</option></select></label>
@@ -560,8 +580,8 @@ def build_search_page(entries, meta, version, today, offline=False, scripture=No
 <script type="application/json" id="data">{data_json}</script>
 <script>const OFFLINE={'true' if offline else 'false'};{SEARCH_JS.replace("__ERRATA_EMAIL__", ERRATA_EMAIL)}{SELFCHECK_JS if offline else ''}</script>
 """
-    return head_note + page_shell("圣经条目库（约翰福音+使徒行传） — 检索", body,
-                                  description="约翰福音人物、地点、文物、事件与问题条目检索：经文、背景证据、解释、应用四层分开。",
+    return head_note + page_shell("圣经条目库（全66卷） — 检索", body,
+                                  description="圣经66卷人物、地点、文物、事件与难解经文条目检索：经文、背景证据、解释、应用四层分开。",
                                   canonical="" if offline else f"{SITE_BASE}/")
 
 
@@ -729,9 +749,9 @@ def build_entry_page(entry, by_id, version, today, chapters=None, sermons=None, 
 
 # ---------------------------------------------------------------- 讲义
 def build_handout_md(entries, version, today):
-    lines = [f"# 圣经条目讲义（约翰福音+使徒行传）", "",
+    lines = [f"# 圣经条目讲义（全66卷）", "",
              f"数据版本 {version} · 生成日期 {today} · 共 {len(entries)} 条。"
-             f"{GRADE_NOTE}。含约翰福音21章+使徒行传28章全文（1919官话和合译本原版，公有领域）；讲道只含元数据与链接，不含音频/全文。", ""]
+             f"{GRADE_NOTE}。含1919官话和合译本原版全文（公有领域）；讲道只含元数据与链接，不含音频/全文。", ""]
     for e in entries:
         lines += [f"## {e.get('question_title') or e.get('title')}", "",
                   f"- 条目编号：{e.get('id')}｜类型：{TYPE_LABELS.get(e.get('type'), e.get('type'))}"
@@ -777,10 +797,10 @@ def build_handout_html(entries, version, today):
 <h3>四、应用</h3><p>{esc(e.get('application'))}</p>
 <h3>来源</h3>{render_sources(e)}
 <footer>条目编号 {esc(e.get('id'))}</footer></div>""")
-    body = (f"<h1>圣经条目讲义（约翰福音+使徒行传）</h1><p class='meta'>数据版本 {esc(version)} · 生成日期 {esc(today)} "
-            f"· 共 {len(entries)} 条 · {esc(GRADE_NOTE)} · 含约翰福音21章+使徒行传28章全文（1919官话和合译本原版，公有领域）；讲道只含元数据与链接，不含音频/全文 · "
+    body = (f"<h1>圣经条目讲义（全66卷）</h1><p class='meta'>数据版本 {esc(version)} · 生成日期 {esc(today)} "
+            f"· 共 {len(entries)} 条 · {esc(GRADE_NOTE)} · 含1919官话和合译本原版全文（公有领域）；讲道只含元数据与链接，不含音频/全文 · "
             f"打印：浏览器 Ctrl/Cmd+P</p>" + "".join(blocks))
-    return page_shell("圣经条目讲义（约翰福音+使徒行传）（可打印）", body)
+    return page_shell("圣经条目讲义（全66卷）（可打印）", body)
 
 
 # ---------------------------------------------------------------- 其他产物
@@ -808,8 +828,8 @@ def build_sitemap(entries, today):
 
 
 def build_llms(entries, version, today):
-    lines = ["# 圣经条目库（约翰福音+使徒行传）", "",
-             f"> 约翰福音人物/地点/文物/事件/问题条目，共 {len(entries)} 条。"
+    lines = ["# 圣经条目库（全66卷）", "",
+             f"> 圣经66卷人物/地点/文物/事件/难解条目，共 {len(entries)} 条。"
              f"每条四层分开：经文、背景证据、解释、应用。{GRADE_NOTE}。",
              f"> 数据版本 {version}，生成日期 {today}。正式地址 https://askbible.me/tiaomu/ 。",
              "", "## 条目索引（id 标题 一句话）", ""]
@@ -822,7 +842,17 @@ def build_llms(entries, version, today):
 def build_tingdao_index(entries, sermons=None, sermon_meta=None):
     sermons = sermons or []
     books = {}
-    for book, nch in (("John", 21), ("Acts", 28)):
+    book_chapters = {}
+    for e in entries:
+        for r in e.get("scripture_refs") or []:
+            if isinstance(r, dict) and r.get("book") and not r.get("cross_ref"):
+                rng = parse_ref(r.get("ref", "")) or (0, 0, 0, 0)
+                book_chapters[r["book"]] = max(book_chapters.get(r["book"], 0), rng[2])
+    for sm in sermons:
+        sr = sm.get("scripture_range") or {}
+        if sr.get("book") and sr.get("chapter_end"):
+            book_chapters[sr["book"]] = max(book_chapters.get(sr["book"], 0), sr["chapter_end"])
+    for book, nch in sorted(book_chapters.items()):
         chapters = {}
         for c in range(1, nch + 1):
             chapters[str(c)] = {
@@ -896,7 +926,7 @@ def main(argv=None):
         p.write_text(content, encoding="utf-8")
         written.append(str(p))
 
-    write("index.html", build_search_page(entries, meta, version, today, scripture={"meta": scripture_meta, "books": scripture_chapters}, sermons=sermons, sermon_meta=sermon_meta))
+    write("index.html", build_search_page(entries, meta, version, today, scripture={}, sermons=sermons, sermon_meta=sermon_meta))
     write("selfcheck.html", build_selfcheck_page(entries, version, today, sermons=sermons, sermon_meta=sermon_meta))
     write("errata.html", build_errata_page(entries, version, today))
     write("offline.html", build_search_page(entries, meta, version, today, offline=True, scripture={"meta": scripture_meta, "books": scripture_chapters}, sermons=sermons, sermon_meta=sermon_meta))
@@ -913,7 +943,10 @@ def main(argv=None):
           json.dumps(build_xiaoxiao_scenes(entries), ensure_ascii=False, indent=2))
 
     # 尝试用 LibreOffice 把讲义.html 转 PDF；失败只提示不报错
-    soffice = shutil.which("soffice") or shutil.which("libreoffice")
+    # 66卷全量讲义过长，>400条跳过整本PDF（讲义.html可打印，PDF走Release分卷）
+    soffice = shutil.which("soffice") or shutil.which("libreoffice") if len(entries) <= 400 else None
+    if len(entries) > 400:
+        print("提示：条目>400，跳过整本讲义PDF生成（保留讲义.html/md）。")
     if soffice:
         try:
             r = subprocess.run([soffice, "--headless", "--convert-to", "pdf",

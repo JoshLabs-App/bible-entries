@@ -106,12 +106,27 @@ def _quality(sermon):
     return q
 
 
+_RELATED_CACHE = {}
+
 def related_sermons(entry, sermons, limit=5):
+    _key = (entry.get("id"), id(sermons), limit)
+    if _key in _RELATED_CACHE:
+        return _RELATED_CACHE[_key]
+    result = _related_sermons_uncached(entry, sermons, limit)
+    _RELATED_CACHE[_key] = result
+    return result
+
+def _related_sermons_uncached(entry, sermons, limit=5):
     """排序：相关性等级（人工>精确节范围>同章>同卷）为纲，等级权重 100，
     同等级内按质量分（音频/文字/时长适中）；贪心选取时已选讲员每次重复扣 20 分，
     使前 5 篇尽量不同讲员；权重小于等级差（100），实测 620 篇数据下精确匹配篇数不降。"""
+    entry_books = {r.get("book") for r in (entry.get("scripture_refs") or [])
+                   if isinstance(r, dict) and not r.get("cross_ref")}
     scored = []
     for s in sermons:
+        if entry_books and (s.get("scripture_range") or {}).get("book") not in entry_books \
+                and entry.get("id") not in (s.get("related_entry_ids") or []):
+            continue
         lvl, why = match_score(entry, s)
         if lvl >= 0:
             scored.append({"sermon": s, "match_level": lvl, "match_reason": why,
@@ -132,7 +147,28 @@ def related_sermons(entry, sermons, limit=5):
 
 
 def load_sermons(path=None):
-    p = Path(path) if path else PROJECT_ROOT / "data" / "sermons.json"
+    """默认合并 data/sermons-full/ 全66卷分卷索引（去重后原讲道）；
+    显式传 path 时只读该文件。未定主经文文件不参与条目匹配，不载入。"""
+    if path:
+        p = Path(path)
+        if not p.exists():
+            return {"status": "待接入真实讲道元数据"}, []
+        raw = json.loads(p.read_text(encoding="utf-8"))
+        return raw.get("meta") or {}, raw.get("sermons") or []
+    full = PROJECT_ROOT / "data" / "sermons-full"
+    sermons, seen = [], set()
+    if full.exists():
+        for f in sorted(full.glob("*.json")):
+            if f.name.startswith("UNDETERMINED") or f.name.startswith("_"):
+                continue
+            raw = json.loads(f.read_text(encoding="utf-8"))
+            for s in raw.get("sermons") or []:
+                if s.get("id") not in seen:
+                    seen.add(s.get("id")); sermons.append(s)
+    if sermons:
+        return {"status": f"已接入听道全库索引（分卷文件合并 {len(sermons)} 篇已定主经文讲道）",
+                "sermon_count": len(sermons)}, sermons
+    p = PROJECT_ROOT / "data" / "sermons.json"
     if not p.exists():
         return {"status": "待接入真实讲道元数据"}, []
     raw = json.loads(p.read_text(encoding="utf-8"))
