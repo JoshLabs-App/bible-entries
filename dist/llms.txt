@@ -1,0 +1,107 @@
+# 圣经条目库（约翰福音+使徒行传）
+
+> 约翰福音人物/地点/文物/事件/问题条目，共 100 条。每条四层分开：经文、背景证据、解释、应用。考证档只评历史考证/识别，不评经文本身。
+> 数据版本 1.0.0，生成日期 2026-12-27。正式地址 https://askbible.me/tiaomu/ 。
+
+## 条目索引（id 标题 一句话）
+
+- JN-P01 施洗约翰：他在约旦河一带呼召人悔改受洗，并公开指出耶稣是神的羔羊，自己只是为他预备道路的人。（https://askbible.me/tiaomu/entries/JN-P01.html）
+- JN-P02 安得烈：他原是施洗约翰的门徒，听见见证后跟随耶稣，又先去找哥哥西门彼得，把他带到耶稣那里。（https://askbible.me/tiaomu/entries/JN-P02.html）
+- JN-P03 西门彼得：加利利渔夫，被耶稣称为矶法（彼得）；他热心却也跌倒，三次不认主，复活后被耶稣三次问爱并托付牧养。（https://askbible.me/tiaomu/entries/JN-P03.html）
+- JN-P04 腓力：他是伯赛大的使徒腓力，被耶稣呼召后找拿但业；注意与使徒行传的执事腓利不是同一人。（https://askbible.me/tiaomu/entries/JN-P04.html）
+- JN-P05 拿但业：加利利迦拿人，起初怀疑拿撒勒能出什么好的，见耶稣后承认他是神的儿子、以色列的王。（https://askbible.me/tiaomu/entries/JN-P05.html）
+- JN-P06 尼哥底母：法利赛人、犹太人的官，夜里来问重生；后来在公会中为耶稣说公道话，葬礼时带来没药沉香。（https://askbible.me/tiaomu/entries/JN-P06.html）
+- JN-P07 撒马利亚妇人：她在叙加井边与耶稣谈活水与敬拜，回去向全城作见证，许多撒马利亚人因此信了。（https://askbible.me/tiaomu/entries/JN-P07.html）
+- JN-P08 马大：伯大尼的马大，拉撒路与马利亚的姐姐；她迎接耶稣、宣告他是基督，在筵席上伺候。（https://askbible.me/tiaomu/entries/JN-P08.html）
+- JN-P09 伯大尼的马利亚：拉撒路的姐妹马利亚，在筵席上用极贵的真哪哒香膏抹耶稣的脚，并用头发去擦。（https://askbible.me/tiaomu/entries/JN-P09.html）
+- JN-P10 拉撒路：伯大尼的拉撒路，耶稣所爱的人，病死四天后被耶稣从坟墓中呼唤出来。（https://askbible.me/tiaomu/entries/JN-P10.html）
+- JN-P11 犹大（加略人）：十二门徒之一，管钱囊的加略人犹大；他领兵丁来捉耶稣，约翰福音称他是贼、常取囊中所存的。（https://askbible.me/tiaomu/entries/JN-P11.html）
+- JN-P12 该亚法：当年的大祭司该亚法，主张一个人替百姓死；耶稣被捉后先解到岳父亚那，再送到他那里。（https://askbible.me/tiaomu/entries/JN-P12.html）
+- JN-P13 本丢彼拉多：罗马驻犹太巡抚（长官）本丢彼拉多，在衙门审问耶稣，查不出罪却仍把他交给人钉十字架。（https://askbible.me/tiaomu/entries/JN-P13.html）
+- JN-P14 抹大拉的马利亚：加利利抹大拉的马利亚，站在十字架旁，清早到坟墓，第一个看见复活的耶稣并去报信。（https://askbible.me/tiaomu/entries/JN-P14.html）
+- JN-P15 多马：十二门徒之一，绰号低土马；他要亲眼看见才信，复活主向他显现，他宣告『我的主，我的神』。（https://askbible.me/tiaomu/entries/JN-P15.html）
+- JN-L01 约旦河外的伯大尼：施洗约翰活动、耶稣受洗传统所指的约旦河东岸地点，今多指向约旦的 Al-Maghtas，但确切位置仍有争议。（https://askbible.me/tiaomu/entries/JN-L01.html）
+- JN-L02 迦拿：加利利的迦拿是水变酒与大臣儿子得医治的场景地，今有 Khirbet Qana 与 Kafr Kanna 两处主要候选。（https://askbible.me/tiaomu/entries/JN-L02.html）
+- JN-L03 耶路撒冷圣殿山：圣殿山是耶路撒冷老城东南的高台，希律扩建的平台与挡土墙至今可见，圣殿建筑本身已不存。（https://askbible.me/tiaomu/entries/JN-L03.html）
+- JN-L04 叙加与雅各井：叙加在撒马利亚示剑一带，传统雅各井在今纳布卢斯东郊巴拉塔的东正教堂地窖内。（https://askbible.me/tiaomu/entries/JN-L04.html）
+- JN-L05 迦百农：迦百农在加利利湖西北岸，今 Tell Hum 遗址有玄武岩房屋与白色石灰岩会堂遗存。（https://askbible.me/tiaomu/entries/JN-L05.html）
+- JN-L06 毕士大池：毕士大池在耶路撒冷老城东北、圣安妮教堂旁，是双池加五廊的形制，与约翰福音5:2的描述对应。（https://askbible.me/tiaomu/entries/JN-L06.html）
+- JN-L07 西罗亚池：西罗亚池在大卫城南端，2004年以来发掘出第二圣殿时期的阶梯式大池遗存。（https://askbible.me/tiaomu/entries/JN-L07.html）
+- JN-L08 伯大尼村（拉撒路家）：伯大尼在橄榄山东坡、今 al-Eizariya，传统拉撒路墓与历代教堂遗存同在一处。（https://askbible.me/tiaomu/entries/JN-L08.html）
+- JN-L09 汲沦溪旁的园子：约翰福音只说耶稣过汲沦溪进了一个园子，未提客西马尼之名，传统地点在橄榄山西麓。（https://askbible.me/tiaomu/entries/JN-L09.html）
+- JN-L10 各各他与安葬的园子：传统地点在圣墓教堂内，另一候选是城北花园墓；约翰强调十字架旁园子里有新坟墓。（https://askbible.me/tiaomu/entries/JN-L10.html）
+- JN-A01 彼拉多石碑：凯撒利亚出土的拉丁铭文石碑刻有彼拉多之名与官衔，现藏以色列博物馆。（https://askbible.me/tiaomu/entries/JN-A01.html）
+- JN-A02 该亚法骨瓮：1990年耶路撒冷南墓穴出土的华丽骨瓮刻有约瑟·该亚法之名，是否属大祭司本人仍有争议。（https://askbible.me/tiaomu/entries/JN-A02.html）
+- JN-A03 约翰福音蒲草纸残片 P52：P52 是约翰福音18章的一小片蒲草纸残片，藏于曼彻斯特莱兰兹图书馆，是最早的福音书抄本残片之一。（https://askbible.me/tiaomu/entries/JN-A03.html）
+- JN-A04 约翰福音抄本 P66：P66 是近乎完整的约翰福音蒲草纸册子本，藏于日内瓦附近的博德默基金会。（https://askbible.me/tiaomu/entries/JN-A04.html）
+- JN-A05 毕士大双池遗址：双池中间隔墙加四周廊子共五廊，形制与约翰福音5:2的五廊描述对应。（https://askbible.me/tiaomu/entries/JN-A05.html）
+- JN-A06 西罗亚池遗址：大卫城南端发掘出第二圣殿晚期的阶梯池局部，池体大部分仍在现代建筑与道路之下。（https://askbible.me/tiaomu/entries/JN-A06.html）
+- JN-A07 圣殿山挡土墙与西墙：西墙是希律扩建圣殿平台的西侧挡土墙，不是圣殿建筑本身的墙。（https://askbible.me/tiaomu/entries/JN-A07.html）
+- JN-A08 迦百农遗址与会堂：不是。现存白色石灰岩会堂建于一世纪之后，其下有更早的玄武岩基础，年代仍在讨论。（https://askbible.me/tiaomu/entries/JN-A08.html）
+- JN-A09 彼拉多时期铜币：彼拉多任内在耶路撒冷铸的小铜币有罗马祭器图案，但币上没有彼拉多之名。（https://askbible.me/tiaomu/entries/JN-A09.html）
+- JN-A10 雅各井遗址：井在纳布卢斯东郊东正教堂地窖内，为岩凿深井，上方历代建堂，传统延续久远。（https://askbible.me/tiaomu/entries/JN-A10.html）
+- JN-E01 水变酒（迦拿婚宴）：约翰记耶稣在迦拿婚宴使水变酒，称这是他所行的头一件神迹。（https://askbible.me/tiaomu/entries/JN-E01.html）
+- JN-E02 洁净圣殿：四卷都记耶稣在圣殿赶出买卖的人，但约翰放在事奉开始，其他三卷放在最后一周。（https://askbible.me/tiaomu/entries/JN-E02.html）
+- JN-E03 井边谈道：耶稣在叙加井边向撒玛利亚妇人要水，谈到活水、她的生活与真正的敬拜。（https://askbible.me/tiaomu/entries/JN-E03.html）
+- JN-E04 毕士大池边医治：耶稣在安息日于毕士大池医治病了三十八年的人，池的五廊子描述与发掘相合。（https://askbible.me/tiaomu/entries/JN-E04.html）
+- JN-E05 五饼二鱼：四卷福音都记耶稣用五饼二鱼喂饱约五千人，约翰记孩童与逾越节临近等细节。（https://askbible.me/tiaomu/entries/JN-E05.html）
+- JN-E06 生来瞎眼的人得看见：耶稣使生来瞎眼的人看见，他在法利赛人盘问下逐步认信，最终被赶出会堂。（https://askbible.me/tiaomu/entries/JN-E06.html）
+- JN-E07 拉撒路复活：耶稣使死了四天的拉撒路从坟墓出来，祭司长与法利赛人因此定意要杀耶稣。（https://askbible.me/tiaomu/entries/JN-E07.html）
+- JN-E08 为门徒洗脚：最后晚餐时耶稣束腰为门徒洗脚，彼得先拒绝后接受，耶稣以此立下彼此服侍的榜样。（https://askbible.me/tiaomu/entries/JN-E08.html）
+- JN-E09 彼拉多审判：约翰详记彼拉多与耶稣关于王权与真理的对话，四卷皆记审判，彼拉多其人亦见于卷外史料。（https://askbible.me/tiaomu/entries/JN-E09.html）
+- JN-E10 空坟墓与复活显现：约翰记抹大拉马利亚先到空坟墓、耶稣向门徒显现；保罗书信的复活传统须标对照阅读，不混为一谈。（https://askbible.me/tiaomu/entries/JN-E10.html）
+- JN-Q01 “太初有道，道与神同在，道就是神”：第三句的“神”无冠词，语法上多解作表明道的本性，而非“一个神”或与父等同。（https://askbible.me/tiaomu/entries/JN-Q01.html）
+- JN-Q02 “人若不重生”（从上头生）：原文一词双关：尼哥底母听成再一次生，耶稣说的是从上头、从圣灵生。（https://askbible.me/tiaomu/entries/JN-Q02.html）
+- JN-Q03 “吃我肉、喝我血”：这是约翰6章最难懂的话，门徒当时也说这话甚难；须放在生命之粮整段里读。（https://askbible.me/tiaomu/entries/JN-Q03.html）
+- JN-Q04 行淫妇人段落文本问题：7:53-8:11不见于早期重要抄本，位置在各抄本中漂移，现代译本多加括号或脚注。（https://askbible.me/tiaomu/entries/JN-Q04.html）
+- JN-Q05 “你们赦免谁的罪，谁的罪就赦免了”：复活当晚耶稣向门徒吹气、赐圣灵后说这话；权柄的性质与范围解释不一。（https://askbible.me/tiaomu/entries/JN-Q05.html）
+- AC-P01 彼得：加利利渔夫出身的使徒，五旬节讲道、在美门医治瘸腿者、在公会面前作见证，是耶路撒冷教会早期的发言人。（https://askbible.me/tiaomu/entries/AC-P01.html）
+- AC-P02 使徒约翰：西庇太的儿子，常与彼得同行：美门医治、被捕受审、往撒马利亚按手，后来在耶路撒冷会议与保罗握手（加2:9，对照阅读）。（https://askbible.me/tiaomu/entries/AC-P02.html）
+- AC-P03 巴拿巴：居比路出生的利未人约瑟，使徒称他巴拿巴，就是劝慰子；他卖了田地把价银放在使徒脚前，后来引荐扫罗、与保罗同行宣教。（https://askbible.me/tiaomu/entries/AC-P03.html）
+- AC-P04 雅各，主的兄弟：耶稣的兄弟，复活后成为耶路撒冷教会柱石；徒15会议由他作总结裁决，徒21保罗向他报告。约瑟夫记载他约公元62年被石刑处死。（https://askbible.me/tiaomu/entries/AC-P04.html）
+- AC-P05 司提反：七位执事之一，满有信心与圣灵；在会堂辩论被控亵渎摩西和神，讲完以色列历史长篇讲道后被石头打死，是教会第一位殉道者。（https://askbible.me/tiaomu/entries/AC-P05.html）
+- AC-P06 传福音的腓利：不是。传福音的腓利是七位执事之一，在撒马利亚传道、给埃提阿伯太监施洗，后定居该撒利亚，有四个说预言的女儿。（https://askbible.me/tiaomu/entries/AC-P06.html）
+- AC-P07 保罗：原名扫罗，逼迫教会后在大马士革路上归主，成为向外邦人传道的使徒；徒13-28以他为中心，最后上告该撒抵达罗马。（https://askbible.me/tiaomu/entries/AC-P07.html）
+- AC-P08 亚拿尼亚与撒非喇：耶路撒冷信徒夫妇，卖田后私自留下几分价银，却谎称全数奉献；彼得指出他们欺哄圣灵，二人先后仆倒死了。（https://askbible.me/tiaomu/entries/AC-P08.html）
+- AC-P09 哥尼流：该撒利亚的意大利营百夫长，敬畏神的外邦人；彼得进他家传道，圣灵降在外邦人身上，他全家受洗，是外邦使命的转折点。（https://askbible.me/tiaomu/entries/AC-P09.html）
+- AC-P10 吕底亚：推雅推喇城卖紫色布疋的妇人，素来敬拜神；在腓立比河边听保罗讲道，全家受洗，并接待保罗一行住在她家。（https://askbible.me/tiaomu/entries/AC-P10.html）
+- AC-P11 亚居拉与百基拉：本都出生的犹太织帐棚夫妇，因克劳狄下令犹太人离开罗马而到哥林多，与保罗同工，后在以弗所指教亚波罗。（https://askbible.me/tiaomu/entries/AC-P11.html）
+- AC-P12 希律亚基帕一世：希律大帝之孙，杀雅各、囚彼得的王；在该撒利亚接受众人「这是神的声音」的呼喊后突然死去。（https://askbible.me/tiaomu/entries/AC-P12.html）
+- AC-P13 腓力斯与非斯都：犹太巡抚腓力斯囚保罗两年、指望贿赂；继任者非斯都开庭后，保罗上告该撒，非斯都只得把他解往罗马。（https://askbible.me/tiaomu/entries/AC-P13.html）
+- AC-P14 迦流：亚该亚方伯（总督），在哥林多拒绝审理犹太人对保罗的控告；德尔斐铭文定其任期约公元51/52年，是保罗生平的年代锚点。（https://askbible.me/tiaomu/entries/AC-P14.html）
+- AC-P15 提摩太：路司得人，母亲是信主的犹太妇人、父亲是希腊人；保罗带他同行，为犹太人的缘故给他行割礼，后差他往各教会。（https://askbible.me/tiaomu/entries/AC-P15.html）
+- AC-L01 圣殿美门与所罗门廊：美门是圣殿的门，瘸腿者天天被抬来求赙济；所罗门廊是圣殿东边柱廊，医治后众人聚集、彼得讲道之处。（https://askbible.me/tiaomu/entries/AC-L01.html）
+- AC-L02 公会：机构与开会地点：耶路撒冷犹太最高议事/司法机构，由大祭司家族、长老、文士组成；徒4清晨聚集审问彼得约翰，但路加没有写明会场。（https://askbible.me/tiaomu/entries/AC-L02.html）
+- AC-L03 撒马利亚城 / 塞巴斯特：腓利传道、行神迹的撒马利亚一座城；古撒马利亚城被希律重建改名塞巴斯特，居民与犹太人素有隔阂。（https://askbible.me/tiaomu/entries/AC-L03.html）
+- AC-L04 大马士革：叙利亚古城，扫罗持大祭司文书前往捉拿信徒，在城外遇见复活的耶稣，进城后由亚拿尼亚按手、受洗。（https://askbible.me/tiaomu/entries/AC-L04.html）
+- AC-L05 叙利亚安提阿：叙利亚大城，门徒先在这里被称为基督徒；巴拿巴与扫罗在此教导，教会差派他们第一次宣教，徒15争论也从这里开始。（https://askbible.me/tiaomu/entries/AC-L05.html）
+- AC-L06 居比路：撒拉米与帕弗：巴拿巴的故乡岛；二人在撒拉米会堂传道，到帕弗遇行法术的以吕马，方伯士求保罗信了主。（https://askbible.me/tiaomu/entries/AC-L06.html）
+- AC-L07 彼西底安提阿：小亚细亚内陆的罗马殖民地，保罗在此会堂讲长篇讲道，被赶出后转向外邦人；与叙利亚安提阿是两座城。（https://askbible.me/tiaomu/entries/AC-L07.html）
+- AC-L08 腓立比：马其顿的罗马殖民地，保罗在欧洲传道的第一站：吕底亚信主、使女得释放、保罗西拉被囚又蒙释放。（https://askbible.me/tiaomu/entries/AC-L08.html）
+- AC-L09 雅典亚略巴古：雅典卫城西北的山丘与议事机构；保罗被带到那里，借「未识之神」的坛讲创造主与复活，听众反应分歧。（https://askbible.me/tiaomu/entries/AC-L09.html）
+- AC-L10 哥林多：亚该亚首府、双港商业城；保罗住了一年半，遇亚居拉夫妇、在迦流面前受审，后写信给哥林多教会。（https://askbible.me/tiaomu/entries/AC-L10.html）
+- AC-L11 以弗所：亚细亚省大城、亚底米庙所在；保罗在此传道两年多，银匠底米丢煽动骚乱，众人涌进戏园。（https://askbible.me/tiaomu/entries/AC-L11.html）
+- AC-L12 该撒利亚：希律建的海港城、罗马巡抚驻地；哥尼流在此、腓利定居于此、亚基帕死于此、保罗在此囚禁受审两年后解往罗马。（https://askbible.me/tiaomu/entries/AC-L12.html）
+- AC-A01 迦流铭文（德尔斐）：德尔斐出土的克劳狄书信石刻，称迦流为皇帝朋友与方伯；以皇帝纪年定在公元52年上半年，是保罗年代学的锚点。（https://askbible.me/tiaomu/entries/AC-A01.html）
+- AC-A02 以拉都铺路铭文（哥林多）：哥林多剧场东侧铺路石刻拉丁文：「以拉都为其市政官职，自费铺设此路。」是否即罗马书16:23的以拉都，学界未定。（https://askbible.me/tiaomu/entries/AC-A02.html）
+- AC-A03 狄奥多托会堂铭文：希腊文石刻记祭司兼会堂领袖狄奥多托建会堂读律法、教诫命，并设客房与水源接待外来者；是第二圣殿晚期耶路撒冷希腊语会堂的实物。（https://askbible.me/tiaomu/entries/AC-A03.html）
+- AC-A04 圣殿警戒铭文（soreg inscription）：希腊文石牌警告外族人不得进入圣殿栏杆以内，违者自负死责；徒21保罗被控带希腊人进殿，群众因此骚乱。（https://askbible.me/tiaomu/entries/AC-A04.html）
+- AC-A05 帖撒罗尼迦「地方官」铭文（politarch）：不是。帖撒罗尼迦铭文显示该城首席官员的正式称号就是politarch（地方官），与徒17:6、8用词完全吻合。（https://askbible.me/tiaomu/entries/AC-A05.html）
+- AC-A06 以弗所亚底米神龛与银匠行业证据：银龛实物未存世；存世的是亚底米庙遗址、女神像与大剧场。徒19的骚乱背景靠城市考古，银匠行业细节靠路加记载。（https://askbible.me/tiaomu/entries/AC-A06.html）
+- AC-A07 使徒行传早期抄本P45：三世纪纸草抄本，含四福音与使徒行传残叶（徒4-17章部分），是现存最早的四福音+使徒行传合订本之一。（https://askbible.me/tiaomu/entries/AC-A07.html）
+- AC-A08 哥林多审判台（bema/rostra）：哥林多论坛中部偏南的讲坛遗迹，被许多学者认为就是徒18迦流审讯的审判台，但无铭文定点。（https://askbible.me/tiaomu/entries/AC-A08.html）
+- AC-E01 五旬节：耶稣复活后第一个五旬节，圣灵降临，门徒用各国语言说话，彼得讲道，约三千人受洗加入。（https://askbible.me/tiaomu/entries/AC-E01.html）
+- AC-E02 美门瘸腿者得医治（徒3）：申初祷告时彼得奉耶稣名医治生来瘸腿者，众人在所罗门廊聚集，彼得讲道，祭司与撒都该人因此拿人。（https://askbible.me/tiaomu/entries/AC-E02.html）
+- AC-E03 彼得、约翰被捕并在公会受审（徒4:1-22）：美门医治次日，彼得约翰被祭司、守殿官、撒都该人拿住关押，清晨在公会受审，被禁止奉耶稣名讲论后释放。（https://askbible.me/tiaomu/entries/AC-E03.html）
+- AC-E04 凡物公用与巴拿巴卖田（徒4:32-37）：信徒一心一意、无人说东西是自己的，卖田产房屋把价银放在使徒脚前按需分配；巴拿巴卖田捐银是正面范例。（https://askbible.me/tiaomu/entries/AC-E04.html）
+- AC-E05 司提反殉道（徒6-7）：七执事之一的司提反在会堂辩论被诬告，公会前讲以色列历史，指责听众抗拒圣灵，被拉出城外用石头打死，扫罗在场看守衣裳。（https://askbible.me/tiaomu/entries/AC-E05.html）
+- AC-E06 扫罗在大马士革路上归主（徒9）：逼迫教会的扫罗往大马士革路上被复活的耶稣拦住，瞎眼三日，亚拿尼亚按手使他复明受洗，开始传道。（https://askbible.me/tiaomu/entries/AC-E06.html）
+- AC-E07 哥尼流家外邦人受圣灵（徒10-11）：该撒利亚百夫长哥尼流敬畏神，彼得见异象后进他家讲道，外邦人受圣灵，彼得为他们施洗并回耶路撒冷解释。（https://askbible.me/tiaomu/entries/AC-E07.html）
+- AC-E08 耶路撒冷会议（徒15）：安提阿争论外邦信徒须否受割礼守摩西律法，保罗巴拿巴上耶路撒冷，使徒长老议定不加难担，只写信嘱咐禁戒四事。（https://askbible.me/tiaomu/entries/AC-E08.html）
+- AC-E09 以弗所骚乱（徒19）：银匠底米丢煽动众人涌进戏园喊亚底米大哉约两小时，城里书记劝众人依法申诉，遣散聚会。（https://askbible.me/tiaomu/entries/AC-E09.html）
+- AC-E10 保罗上告该撒、航海沉船并抵达罗马（徒25-28）：在该撒利亚受审时上告该撒，乘船经地中海遇风暴沉船于马耳他，最终抵达罗马，在自己所租房子里放胆传道两年。（https://askbible.me/tiaomu/entries/AC-E10.html）
+- AC-Q01 路加是作者吗？「我们」段落与提阿非罗：传统认为医生路加写路加福音与使徒行传给提阿非罗；「我们」段落显示作者在部分旅程中同行，但作者身份与年代学界有争论。（https://askbible.me/tiaomu/entries/AC-Q01.html）
+- AC-Q02 徒4:12「除他以外，别无拯救」是什么意思？：彼得在公会前说：治好瘸腿者的耶稣名是神所赐、天下人间唯一使人得救的名；「得救」与「得痊愈」在原文同词根。（https://askbible.me/tiaomu/entries/AC-Q02.html）
+- AC-Q03 亚拿尼亚、撒非喇为何死？罪在保留价银还是欺哄圣灵？：罪不在保留价银——彼得明说田地与价银都由自己作主；罪在同谋欺哄圣灵、试探主的灵，谎称全数奉献。（https://askbible.me/tiaomu/entries/AC-Q03.html）
+- AC-Q04 徒15耶路撒冷会议与加拉太书2是同一次吗？：多数学者认为是同一次（约公元48/49年），但两处记载有出入：公开会议与私下会面、决议四事在加拉太书未提。（https://askbible.me/tiaomu/entries/AC-Q04.html）
+- AC-Q05 徒8:37、15:34、24:6下-7、28:29为何在1919文本中作括注异文？：这些节在1919译者所据希腊底本中没有、但在部分抄本中出现，译者以括注保留，标示文本不确定而非删节。（https://askbible.me/tiaomu/entries/AC-Q05.html）
