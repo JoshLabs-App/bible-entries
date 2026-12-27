@@ -11,7 +11,7 @@
 | 彼拉多是真实历史人物吗？毕士大池在哪里？ | 正式站检索页，或条目页 `entries/JN-A01.html`、`JN-L06.html` |
 | 使徒行传4章小组查经 | 条目 `AC-E03`（彼得约翰被捕）、`AC-E04`（凡物公用与巴拿巴）、`AC-Q02`（4:12） |
 | 没网/微信里想查 | `dist/offline.html` 离线单文件（含约翰福音21章+使徒行传28章全文） |
-| 小组查经要讲义 | GitHub Release 附件 `讲义.pdf` / `dist/讲义.md` |
+| 小组查经要讲义 | `dist/讲义.md` / `dist/讲义.html`（`讲义.pdf` 未入 git 历史，Release 附件待补） |
 | 背人物地点 | `dist/anki.tsv` 导入 Anki |
 | 让 AI 照库回答 | `skills/bible-entry-guide/` 或 MCP `https://askbible.me/tiaomu/mcp` |
 | 相关讲道（听到） | 条目页「相关讲道」区块；听道全库去重后 7,235 篇原讲道，本库索引约翰+使徒行传 683 篇（只索引链接） |
